@@ -1,5 +1,4 @@
 from Plugins.Plugin import PluginDescriptor
-from Screens.Screen import Screen
 from Screens.ChoiceBox import ChoiceBox
 from Screens.MessageBox import MessageBox
 from enigma import eServiceCenter, eTimer
