@@ -1,0 +1,19 @@
+{
+  "branch": "main",
+  "depends_recipe": "",
+  "description_control": "Reconstruct missing or corrupt .ap and .sc files of movies",
+  "description_recipe": "Reconstruct missing or corrupt .ap and .sc files of movies",
+  "history_source_dir": "reconstructapsc",
+  "internal_package_name": "enigma2-plugin-extensions-reconstructapsc",
+  "module_dir_name": "ReconstructApSc",
+  "output_subdir": "reconstructapsc",
+  "package_name": "enigma2-plugin-extensions-reconstructapsc",
+  "plugin_src_rel": "reconstructapsc",
+  "python_package": "ReconstructApSc",
+  "rdepends_recipe": "",
+  "replaces": "",
+  "repo_name": "ReconstructApSc",
+  "rrecommends": "",
+  "rreplaces": "",
+  "selected_from_plugin_list": true
+}
